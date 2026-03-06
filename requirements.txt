@@ -1,0 +1,9 @@
+gradio
+networkx
+google-generativeai
+pyvis
+pypdf
+python-dotenv
+pydantic
+beautifulsoup4
+requests
